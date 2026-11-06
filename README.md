@@ -1,115 +1,31 @@
-# Hi 👋 I'm Venkatesha S  
+# Venkatesha S
 
-🎓 Master of Computer Applications (MCA) Graduate  
-💻 Aspiring Software / Full Stack Developer  
-📍 Bangalore, Karnataka, India  
+**Analyst – Information & Cybersecurity at Gallagher | IAM, IGA & PAM**
 
-I am an MCA graduate with a strong foundation in **software development, full stack web technologies, and testing**. I have hands-on experience building **secure, responsive web applications** through academic projects and internships. I am passionate about clean coding, problem-solving, and continuously learning new technologies to build impactful software solutions.
+[Portfolio](https://venkatesha-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/venkatesha-agali2000/)
 
----
+## Current Role
 
-## 🚀 About Me
+**Analyst – Information & Cybersecurity**
 
-- MCA graduate with **GPA 8.4/10**
-- Strong knowledge of **Java, Spring Boot, React.js, MySQL**
-- Experience in **full stack development and software testing**
-- Hands-on exposure to **secure data handling & encryption-based systems**
-- Beginner-level knowledge of **AWS & Docker**
-- Actively seeking an **entry-level Software Developer / Full Stack Developer role**
+Gallagher | May 2026–Present
 
----
+## Tools
 
-## 🛠️ Technical Skills
+- **Identity Governance:** One Identity Manager, SailPoint
+- **Directory and scripting:** Active Directory, PowerShell
+- **Authentication and access:** Okta, Duo, Ping Identity
+- **Privileged Access Management:** CyberArk
+- **IT service management:** ServiceNow, ITIL
 
-### Programming Languages
-- Java  
-- Python  
-- C, C++  
-- JavaScript  
-- SQL  
+Building deeper expertise in identity governance, automation, and security.
 
-### Web & Frameworks
-- HTML5, CSS3  
-- React.js  
-- Node.js, Express.js  
-- Spring Boot  
-- Bootstrap, jQuery  
+## Selected Security Projects
 
-### Databases
-- MySQL  
+- [QPause – Quantum-Immune Access Control for Cloud Storage](https://github.com/Venkateshagali/QPause)
+- [Secure Data De-Duplication & Recovery](https://github.com/Venkateshagali/Data-secure-duplication-and-recovery-based-on-public-key-encryption-with-keyword-search)
+- [Online Scam Guide](https://github.com/Venkateshagali/online-scam-guide)
 
-### Testing
-- Manual Testing  
-- Test Case Design  
-- SDLC / STLC  
-- Selenium WebDriver (Automation – Basics)  
+## Additional Background
 
-### Tools & Platforms
-- Git & GitHub  
-- VS Code, Eclipse  
-- Postman  
-- Android Studio  
-
-### Cloud & DevOps (Beginner)
-- AWS (EC2, S3 – Basics)  
-- Docker (Basics)  
-- CI/CD Concepts  
-
----
-
-## 💼 Internship Experience
-
-### Software Developer Intern  
-**TechCiti Software Consulting Pvt. Ltd., Bangalore**  
-*(Nov 2024 – Jan 2025)*  
-
-- Worked on **secure data de-duplication and recovery systems**
-- Implemented **public key encryption** and **keyword-based secure search**
-- Gained hands-on experience in **Java backend development**
-- Focused on secure data handling and optimized retrieval  
-
-### Software Tester Intern  
-**QSpiders CampusConnect, Bangalore**  
-*(Mar 2023 – May 2023)*  
-
-- Hands-on experience in **Java, SQL, and Manual Testing**
-- Worked on **test case design, bug life cycle, XPath, Selenium**
-- Simulated real-time testing scenarios following SDLC  
-
----
-
-## 📌 Key Projects
-
-### Qpause – Quantum-Immune Access Control for Cloud Storage  
-**JSP, Servlets, MySQL**  
-- Developed a secure cloud storage system with encrypted file handling  
-- Implemented authentication, access control, and de-duplication  
-- Ensured privacy-friendly and efficient data retrieval  
-
-### Data Secure De-Duplication & Recovery  
-**Java, HTML, CSS, JavaScript, MySQL**  
-- Built a privacy-focused storage system using keyword-searchable encryption  
-- Implemented hashing, chunking, and recovery mechanisms  
-- Optimized database queries for performance  
-
-### Online Scam Guide  
-**HTML, CSS, JavaScript, PHP, MySQL**  
-- Awareness-based web application to educate users about online scams  
-- Designed a clean and user-friendly interface  
-
----
-
-## 🎯 Career Objective
-
-To obtain an **entry-level Software Developer / Full Stack Developer role** where I can apply my technical skills, contribute to real-world projects, and grow continuously as a software professional.
-
----
-
-## 📫 Connect With Me
-
-- 💼 LinkedIn: https://www.linkedin.com/in/venkatesha-agali2000/  
-- 📧 Email: venkateshagali2000@gmail.com  
-
----
-
-⭐ *Thank you for visiting my GitHub profile. Feel free to explore my repositories and connect with me!*  
+Software development experience with Java, SQL, and web technologies.
